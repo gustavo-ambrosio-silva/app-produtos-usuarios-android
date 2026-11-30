@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base do aplicativo (mesma identidade visual do AppFilmeUsers). -->
+    <style name="Base.Theme.ATT15" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#000000</item>
+        <item name="colorPrimaryDark">@color/barra</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.ATT15" parent="Base.Theme.ATT15" />
+</resources>

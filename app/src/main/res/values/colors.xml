@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="btn">#020005</color>
+    <color name="barra">#3C0C80</color>
+    <color name="destaque">#6A15D6</color>
+    <color name="campo_texto">#3F51B5</color>
+    <color name="campo_hint">#673AB7</color>
+    <color name="texto_secundario">#444444</color>
+    <color name="fundo_tela">#FFFFFF</color>
+</resources>

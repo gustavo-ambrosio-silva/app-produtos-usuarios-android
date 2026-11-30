@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">ATT 1.5</string>
+    <string name="dialogo_titulo">Sistema ATT 1.5</string>
+
+    <!-- Tela principal -->
+    <string name="main_titulo">Sistema ATT 1.5</string>
+    <string name="main_subtitulo">Gerenciamento de usuários e produtos</string>
+    <string name="main_descricao">Cadastre, consulte, altere e exclua registros no banco de dados do aplicativo, armazenado neste aparelho.</string>
+    <string name="main_btn_usuarios">Usuários</string>
+    <string name="main_btn_produtos">Produtos</string>
+    <string name="main_desc_usuarios">Nome, idade, CPF, telefone e CEP</string>
+    <string name="main_desc_produtos">Nome, descrição, valor, tipo e setor</string>
+    <string name="logo_descricao">Logotipo do sistema ATT 1.5</string>
+
+    <!-- Menu -->
+    <string name="menuConsultaUsuarios">Consultar usuários</string>
+    <string name="menuCadastroUsuario">Cadastrar usuário</string>
+    <string name="menuConsultaProdutos">Consultar produtos</string>
+    <string name="menuCadastroProduto">Cadastrar produto</string>
+
+    <!-- Títulos das telas -->
+    <string name="titulo_consulta_usuarios">Usuários</string>
+    <string name="titulo_cadastro_usuario">Cadastro de Usuário</string>
+    <string name="titulo_edicao_usuario">Edição de Usuário</string>
+    <string name="titulo_consulta_produtos">Produtos</string>
+    <string name="titulo_cadastro_produto">Cadastro de Produto</string>
+    <string name="titulo_edicao_produto">Edição de Produto</string>
+
+    <!-- Campos do usuário -->
+    <string name="hint_nome">Nome</string>
+    <string name="hint_idade">Idade</string>
+    <string name="hint_cpf">CPF</string>
+    <string name="hint_telefone">Telefone (com DDD)</string>
+    <string name="hint_cep">CEP</string>
+
+    <!-- Campos do produto -->
+    <string name="hint_descricao">Descrição</string>
+    <string name="hint_valor">Valor (R$)</string>
+    <string name="hint_tipo">Tipo</string>
+    <string name="hint_setor">Setor</string>
+
+    <!-- Rótulos das listagens -->
+    <string name="rotulo_codigo">Código: %1$d</string>
+    <string name="rotulo_idade">Idade: %1$d anos</string>
+    <string name="rotulo_cpf">CPF: %1$s</string>
+    <string name="rotulo_telefone">Telefone: %1$s</string>
+    <string name="rotulo_cep">CEP: %1$s</string>
+    <string name="rotulo_descricao">Descrição: %1$s</string>
+    <string name="rotulo_valor">Valor: %1$s</string>
+    <string name="rotulo_tipo">Tipo: %1$s</string>
+    <string name="rotulo_setor">Setor: %1$s</string>
+
+    <!-- Botões -->
+    <string name="btn_cadastrar">Cadastrar</string>
+    <string name="btn_alterar">Alterar</string>
+    <string name="btn_excluir">Excluir</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_limpar">Limpar</string>
+    <string name="btn_novo_usuario">Novo usuário</string>
+    <string name="btn_novo_produto">Novo produto</string>
+
+    <!-- Pesquisa -->
+    <string name="busca_por_nome">Nome</string>
+    <string name="busca_por_codigo">Código</string>
+    <string name="hint_busca_nome">Digite o nome para pesquisar</string>
+    <string name="hint_busca_codigo">Digite o código</string>
+    <plurals name="resumo_usuarios">
+        <item quantity="one">%d usuário encontrado</item>
+        <item quantity="other">%d usuários encontrados</item>
+    </plurals>
+    <plurals name="resumo_produtos">
+        <item quantity="one">%d produto encontrado</item>
+        <item quantity="other">%d produtos encontrados</item>
+    </plurals>
+    <string name="vazio_usuarios">Nenhum usuário encontrado</string>
+    <string name="vazio_produtos">Nenhum produto encontrado</string>
+    <string name="carregando">Carregando…</string>
+
+    <!-- Validações -->
+    <string name="erro_nome">Informe o nome (até 100 caracteres)</string>
+    <string name="erro_idade">Informe uma idade entre 0 e 150</string>
+    <string name="erro_cpf">CPF inválido</string>
+    <string name="erro_telefone">Telefone inválido: informe DDD + número (10 ou 11 dígitos)</string>
+    <string name="erro_cep">CEP inválido: informe 8 dígitos</string>
+    <string name="erro_descricao">Informe a descrição (até 200 caracteres)</string>
+    <string name="erro_valor">Informe um valor entre R$ 0,00 e R$ 99.999.999,99</string>
+    <string name="erro_tipo">Informe o tipo (até 50 caracteres)</string>
+    <string name="erro_setor">Informe o setor (até 50 caracteres)</string>
+    <string name="erro_formulario">Corrija os campos destacados</string>
+
+    <!-- Confirmações e resultados -->
+    <string name="confirmar_exclusao_usuario">Você realmente deseja excluir o usuário %1$s?</string>
+    <string name="confirmar_exclusao_produto">Você realmente deseja excluir o produto %1$s?</string>
+    <string name="sim_excluir">Sim, excluir</string>
+    <string name="nao">Não</string>
+    <string name="usuario_cadastrado">Usuário cadastrado com sucesso!</string>
+    <string name="usuario_alterado">Usuário alterado com sucesso!</string>
+    <string name="usuario_excluido">Usuário excluído com sucesso!</string>
+    <string name="produto_cadastrado">Produto cadastrado com sucesso!</string>
+    <string name="produto_alterado">Produto alterado com sucesso!</string>
+    <string name="produto_excluido">Produto excluído com sucesso!</string>
+    <string name="usuario_nao_encontrado">Usuário não encontrado.</string>
+    <string name="produto_nao_encontrado">Produto não encontrado.</string>
+    <string name="erro_carregar">Não foi possível carregar os dados.</string>
+    <string name="erro_banco">Falha ao acessar o banco de dados do aplicativo: %1$s</string>
+</resources>

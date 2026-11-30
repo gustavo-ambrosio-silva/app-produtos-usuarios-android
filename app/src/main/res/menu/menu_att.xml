@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mniConsultaUsuarios"
+        android:title="@string/menuConsultaUsuarios" />
+
+    <item
+        android:id="@+id/mniCadastroUsuario"
+        android:title="@string/menuCadastroUsuario" />
+
+    <item
+        android:id="@+id/mniConsultaProdutos"
+        android:title="@string/menuConsultaProdutos" />
+
+    <item
+        android:id="@+id/mniCadastroProduto"
+        android:title="@string/menuCadastroProduto" />
+
+</menu>
